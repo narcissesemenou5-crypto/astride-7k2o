@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Notre journée du 19 décembre</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500&family=Caveat:wght@500&display=swap">
+<style>
+:root{--bd:#702C3C;--bd2:#923E53;--cr:#FAF5EF;--or:#C6A36A;--bg:#FAF5EF;--card:#fff;--soft:#F6ECE6;--ink:#38282B;--ti:#702C3C;--line:#E9C8C9;box-sizing:border-box}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#25131a;--card:#341f28;--soft:#2c1920;--ink:#f1e4e0;--ti:#E9C8C9;--line:#5a3340}}
+:root[data-theme="dark"]{--bg:#25131a;--card:#341f28;--soft:#2c1920;--ink:#f1e4e0;--ti:#E9C8C9;--line:#5a3340}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "DM Sans",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,legend{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+.sc{font:1.5rem/1.3 Caveat,"Brush Script MT",cursive}
+.eyebrow{margin:0;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+[hidden]{display:none!important}
+/* quiz */
+#quiz{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:calc(24px + env(safe-area-inset-top,0px)) 22px 24px;text-align:center;color:var(--cr);background:radial-gradient(ellipse at 50% 0,#923E53,#702C3C 55%,#43161f)}
+.qbox{max-width:420px;width:100%}
+#quiz h1{font-size:2rem;color:var(--cr);margin:6px 0 18px}
+.qo{display:block;width:100%;margin:10px 0;padding:14px;border-radius:16px;border:1px solid #C6A36A99;background:#ffffff14;color:var(--cr);font-weight:500}
+.qo:disabled{opacity:.45;cursor:default}
+#qm{min-height:3.4em;margin-top:12px;color:#f3e3c4}
+/* page */
+header.top{padding:calc(44px + env(safe-area-inset-top,0px)) 22px 36px;text-align:center;color:var(--cr);background:radial-gradient(ellipse at 50% 0,#923E53,#702C3C 60%,#43161f)}
+header.top .eyebrow{color:#E9C8C9}
+header.top h1{font-size:2.2rem;margin:8px 0 12px;color:var(--cr)}
+header.top p{margin:0 auto;max-width:480px}
+#cdn{margin-top:14px;color:#f3e3c4}
+.wrap{max-width:640px;margin:auto;padding:0 16px calc(50px + env(safe-area-inset-bottom,0px))}
+h2{font-size:1.7rem;color:var(--ti);margin:42px 0 6px;text-align:center}
+.sub{text-align:center;margin:0 0 14px;opacity:.85}
+/* petits mots */
+.agenda{margin:18px 0 8px;padding:18px;background:linear-gradient(135deg,#fffaf6,#f7e8e7);border:1px solid var(--or);border-radius:18px;text-align:center;color:#38282B}
+.agenda p{margin:6px 0 12px;font-size:.9rem}
+.agenda button{width:100%;border:0;border-radius:99px;padding:14px 18px;background:var(--bd);color:var(--cr);font-weight:500}
+.agenda small{display:block;margin-top:10px;opacity:.8;font-size:.78rem}
+.jours{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:9px}
+.jr{aspect-ratio:1;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ti);font:600 1.2rem "Cormorant Garamond",serif}
+.jr.open{background:var(--bd);color:var(--cr);border-color:var(--bd)}
+.jr:not(.open){opacity:.6}
+/* coupons */
+.cp{display:flex;gap:14px;align-items:center;background:var(--card);border:2px dashed var(--or);border-radius:16px;padding:14px;margin:12px 0}
+.cp .em{font-size:1.9rem}.cp div{flex:1}.cp b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.2rem;color:var(--ti);line-height:1.2}
+.cp small{opacity:.8}
+.cp button{border:0;border-radius:99px;padding:10px 16px;background:var(--bd);color:var(--cr);font-weight:500}
+.cp button:disabled{background:var(--line);color:var(--ink);cursor:default}
+/* formulaire */
+fieldset{border:0;padding:0;margin:26px 0 0;min-width:0}
+legend{display:block;width:100%;padding:0 0 9px;border-bottom:1px solid var(--line);color:var(--ti);font-size:1.4rem}
+.opts{display:grid;gap:10px;margin:14px 0}
+.opts label{display:flex;align-items:center;gap:12px;padding:13px 14px;background:var(--soft);border:1px solid transparent;border-radius:14px;font-size:.95rem;cursor:pointer}
+.opts label:has(input:checked){border-color:var(--bd2);background:var(--card)}
+.opts input{accent-color:#923E53;width:20px;height:20px;flex:none}
+.in{width:100%;padding:13px;margin-top:10px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:inherit}
+textarea.in{min-height:100px}
+.send{display:block;width:100%;margin-top:28px;padding:16px;border:0;border-radius:99px;background:var(--bd);color:var(--cr);font-weight:500;font-size:1.05rem}
+#err{color:var(--bd2);text-align:center;min-height:1.7em;margin:10px 0 0}
+.note{text-align:center;font-size:.85rem;opacity:.8;margin-top:14px}
+/* questions en accordéon */
+.stp{border:1px solid var(--line);border-radius:16px;margin:12px 0 0;padding:0;background:var(--card);overflow:hidden}
+.stp.fait{border-color:var(--or)}
+.stp legend.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sh{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:14px 16px;background:none;border:0;text-align:left;font:inherit;color:var(--ink)}
+.sh b{display:block;font:600 1.25rem "Cormorant Garamond",serif;color:var(--ti);line-height:1.2}
+.sh .sm{display:block;font-size:.85rem;opacity:.8}
+.sh .tg{font-size:.8rem;color:var(--bd2);white-space:nowrap}
+.sb{padding:0 16px 16px}
+.sa{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
+.sa button{border-radius:99px;padding:11px 20px;border:1px solid var(--or);background:none;color:var(--ti);font-weight:500}
+.sa .nx{background:var(--bd);color:var(--cr);border-color:var(--bd)}
+.sa .nx:disabled{opacity:.45;cursor:default}
+#prog{text-align:center;margin:0 0 4px;min-height:1.7em;color:var(--bd2);font-weight:500}
+/* billet */
+#ok{margin-top:26px;text-align:center}
+.ticket{position:relative;background:var(--card);border:1px solid var(--or);border-radius:16px;padding:22px 20px;text-align:left;margin:14px 0;box-shadow:0 6px 20px #0002}
+.ticket .eyebrow{color:var(--bd2);text-align:center}
+.ticket h3{font-size:2rem;color:var(--ti);text-align:center;margin:4px 0}
+.ticket .when{text-align:center;font-weight:500;margin:0 0 12px}
+.ticket ul{list-style:none;margin:0;padding:0;font-size:.95rem}.ticket li{padding:3px 0}
+.perf{position:relative;border-top:2px dashed var(--or);margin:16px -20px}
+.perf::before,.perf::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:var(--bg)}
+.perf::before{left:-11px}.perf::after{right:-11px}
+.ticket .stub{text-align:center;color:var(--ti)}
+#ok a,#ok .lk{color:var(--ti);font-weight:500}
+#ok .lk{background:none;border:0;text-decoration:underline;padding:0}
+/* fenêtre */
+#ov{position:fixed;inset:0;z-index:9;background:#1e0a10ee;display:flex;align-items:center;justify-content:center;padding:24px}
+.msg{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 12% 12%,#f8e1e4 0,transparent 28%),radial-gradient(ellipse at 90% 88%,#f3e5cf 0,transparent 30%),#FAF5EF;color:#38282B;border-radius:18px;padding:48px 24px;max-width:420px;text-align:center;border:1px solid var(--or);font-family:"Cormorant Garamond",serif;font-size:1.45rem;line-height:1.4;animation:fp .5s ease both;box-shadow:0 12px 35px #0004}
+.msg::before,.msg::after{position:absolute;z-index:-1;pointer-events:none;font-family:serif;line-height:1;letter-spacing:8px;color:#923E53;opacity:.2}
+.msg::before{content:"❀  🌸  ✿";top:9px;right:8px;font-size:1.35rem;transform:rotate(9deg)}
+.msg::after{content:"🌷  ✿  ❀";bottom:8px;left:8px;font-size:1.25rem;transform:rotate(-8deg)}
+.msg small{display:block;font:.8rem "DM Sans",sans-serif;color:#923E53;margin-bottom:10px}
+@keyframes fp{from{transform:perspective(600px) rotateY(80deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+
+<!-- 1. Mini-quiz -->
+<section id="quiz">
+<div class="qbox">
+<p class="eyebrow" id="qn"></p>
+<h1 id="qq"></h1>
+<div id="qo"></div>
+<p id="qm" role="status"></p>
+</div>
+</section>
+
+<!-- Page principale -->
+<div id="main" hidden>
+<header class="top">
+<p class="eyebrow">Notre journée du 19 décembre</p>
+<h1>Préparons notre petit univers ❤️</h1>
+<p>Ma Petite Maman, voici quelques surprises rien que pour toi. Prends ton temps et amuse-toi.</p>
+<p class="sc" id="cdn"></p>
+</header>
+<div class="wrap">
+
+<!-- 2. Un petit mot par jour -->
+<h2>Un petit mot par jour</h2>
+<p class="sub">Une nouvelle carte s’ouvre chaque jour, jusqu’à notre journée.</p>
+<div class="jours" id="jours"></div>
+<div class="agenda">
+  <div class="sc">Un petit rendez-vous avec moi ❤️</div>
+  <p>Ajoute un rappel à 09 h chaque matin pour découvrir ton mot du jour, jusqu'à notre journée du 19 décembre.</p>
+  <button type="button" id="agendaBtn">📅 Ajouter les rappels à mon agenda</button>
+  <small>20 rappels, du 30 novembre au 19 décembre 2026 · Heure du Bénin</small>
+</div>
+
+<!-- 3. Coupons cadeaux -->
+<h2>Tes coupons cadeaux</h2>
+<p class="sub">Touche « Utiliser » quand tu en veux un. Je reçois ton message sur WhatsApp.</p>
+<div id="coupons"></div>
+
+<!-- 4. Choix + billet -->
+<h2>Tes choix pour le 19</h2>
+<p class="sub">Une question à la fois : coche ce qui te ferait plaisir, ou passe celle que tu veux.</p>
+<form id="choix" novalidate>
+
+<p id="prog" role="status"></p>
+<fieldset><legend>🎬 1. Notre film</legend>
+<div class="opts">
+<label><input type="checkbox" name="film" value="Romance"> Romance ❤️</label>
+<label><input type="checkbox" name="film" value="Comédie"> Comédie 😂</label>
+<label><input type="checkbox" name="film" value="Action"> Action 🔥</label>
+<label><input type="checkbox" name="film" value="Thriller / suspense"> Thriller / suspense 👀</label>
+<label><input type="checkbox" name="film" value="Horreur"> Horreur 😱</label>
+<label><input type="checkbox" name="film" value="Animation"> Animation 🧸</label>
+</div>
+<input class="in" name="filmPrecise" placeholder="Un film précis en tête ?" aria-label="Un film précis en tête ?">
+</fieldset>
+
+<fieldset><legend>🍦 2. Notre glacier</legend>
+<div class="opts">
+<label><input type="radio" name="glacier" value="Tu choisis pour moi ❤️"> Tu choisis pour moi ❤️</label>
+<label><input type="radio" name="glacier" value="J’ai un glacier en tête" data-precise="1"> J’ai un glacier en tête</label>
+<label><input type="radio" name="glacier" value="Peu importe, je veux y aller avec toi"> Peu importe, je veux y aller avec toi 🥰</label>
+</div>
+<input class="in" name="glacierPrecise" id="glacierPrecise" placeholder="Nom ou adresse du glacier" aria-label="Nom ou adresse du glacier" hidden>
+</fieldset>
+
+<fieldset><legend>🍽️ 3. Notre repas</legend>
+<div class="opts">
+<label><input type="checkbox" name="repas" value="Poulet et frites"> Poulet et frites 🍗</label>
+<label><input type="checkbox" name="repas" value="Riz et viande"> Riz et viande 🍚</label>
+<label><input type="checkbox" name="repas" value="Poisson"> Poisson 🐟</label>
+<label><input type="checkbox" name="repas" value="Pizza"> Pizza 🍕</label>
+<label><input type="checkbox" name="repas" value="Burger"> Burger 🍔</label>
+<label><input type="checkbox" name="repas" value="Pâtes"> Pâtes 🍝</label>
+<label><input type="checkbox" name="repas" value="Plat béninois"> Plat béninois 🇧🇯</label>
+<label><input type="checkbox" name="repas" value="Repas fait maison"> Repas fait maison</label>
+</div>
+</fieldset>
+
+<fieldset><legend>🍫 4. Nos gourmandises</legend>
+<div class="opts">
+<label><input type="checkbox" name="douceurs" value="Chocolat au lait"> Chocolat au lait</label>
+<label><input type="checkbox" name="douceurs" value="Chocolat noir"> Chocolat noir</label>
+<label><input type="checkbox" name="douceurs" value="Chocolat blanc"> Chocolat blanc</label>
+<label><input type="checkbox" name="douceurs" value="Bonbons"> Bonbons</label>
+<label><input type="checkbox" name="douceurs" value="Biscuits"> Biscuits</label>
+<label><input type="checkbox" name="douceurs" value="Crêpes"> Crêpes</label>
+</div>
+</fieldset>
+
+<fieldset><legend>🎂 5. Notre gâteau</legend>
+<div class="opts">
+<label><input type="radio" name="gateau" value="Chocolat"> Chocolat</label>
+<label><input type="radio" name="gateau" value="Vanille"> Vanille</label>
+<label><input type="radio" name="gateau" value="Fraise"> Fraise</label>
+<label><input type="radio" name="gateau" value="Caramel"> Caramel</label>
+<label><input type="radio" name="gateau" value="Fruits"> Fruits</label>
+<label><input type="radio" name="gateau" value="Surprise-moi"> Surprise-moi !</label>
+</div>
+</fieldset>
+
+<fieldset><legend>🥤 6. Nos boissons</legend>
+<div class="opts">
+<label><input type="checkbox" name="boisson" value="Jus naturel"> Jus naturel</label>
+<label><input type="checkbox" name="boisson" value="Coca-Cola / Fanta"> Coca-Cola / Fanta</label>
+<label><input type="checkbox" name="boisson" value="Eau"> Eau</label>
+<label><input type="checkbox" name="boisson" value="Cocktail sans alcool"> Cocktail sans alcool</label>
+</div>
+</fieldset>
+
+<fieldset><legend>🌹 7. Les fleurs</legend>
+<div class="opts">
+<label><input type="radio" name="fleurs" value="Roses rouges"> Roses rouges</label>
+<label><input type="radio" name="fleurs" value="Roses blanches"> Roses blanches</label>
+<label><input type="radio" name="fleurs" value="Bouquet mélangé"> Bouquet mélangé</label>
+<label><input type="radio" name="fleurs" value="Je te laisse choisir"> Je te laisse choisir</label>
+</div>
+</fieldset>
+
+<fieldset><legend>✨ 8. Notre ambiance</legend>
+<div class="opts">
+<label><input type="checkbox" name="ambiance" value="Romantique"> Romantique ❤️</label>
+<label><input type="checkbox" name="ambiance" value="Cocooning"> Cocooning 🕯️</label>
+<label><input type="checkbox" name="ambiance" value="Musique douce"> Musique douce 🎶</label>
+<label><input type="checkbox" name="ambiance" value="Jeux à deux"> Jeux à deux 🎲</label>
+<label><input type="checkbox" name="ambiance" value="Photos souvenirs"> Photos souvenirs 📸</label>
+</div>
+</fieldset>
+
+<fieldset><legend>💌 9. Une autre envie ?</legend>
+<textarea class="in" name="autres" placeholder="Dis-moi tout ce qui te ferait plaisir..." aria-label="Une autre envie ?"></textarea>
+</fieldset>
+
+<div id="sendWrap" hidden>
+<p id="err" role="alert"></p>
+<button type="submit" class="send">Générer mon billet ❤️</button>
+<p class="note">Ton billet apparaît, puis WhatsApp s’ouvre avec ton message déjà écrit. Il te reste juste à appuyer sur « Envoyer ». 🥰</p>
+</div>
+</form>
+
+<div id="ok" hidden>
+<p class="sc">Ton billet est prêt 🎟️</p>
+<div class="ticket" id="ticket"></div>
+<p><small>Fais une capture d’écran pour le garder. Puis appuie sur « Envoyer » dans WhatsApp pour que ton message m’arrive.</small></p>
+<p><small>WhatsApp ne s’est pas ouvert ? <a id="again" href="#" target="_blank" rel="noopener">Appuie ici</a> ou <button type="button" class="lk" id="copy">copie ton message</button>.</small></p>
+<p id="copied" role="status"></p>
+</div>
+
+</div>
+</div>
+
+<div id="ov" hidden></div>
+
+<script>
+/* ===== À MODIFIER ===== */
+const WA="2290197827626";
+const DEBUT=Date.parse("2026-11-29T00:00:00+01:00");   /* 1re carte */
+const JOUR_J=Date.parse("2026-12-19T00:00:00+01:00");  /* notre journée */
+
+/* Mini-quiz : ok = numéros des bonnes réponses (0 = première) */
+const QUIZ=[
+ {q:"Où nous sommes-nous croisés pour la première fois, en uniforme ?",o:["À la plage","À l’ENA","À l’église","Au marché"],ok:[1],bravo:"Exact. Tout a commencé là. 🎓"},
+ {q:"Notre petit code DCT, c’est combien de lettres ?",o:["2","3","4","5"],ok:[1],bravo:"Trois lettres, et tout un monde derrière. 😅"},
+ {q:"Comment je t’appelle quand je suis de bonne humeur ?",o:["Lakata chou","Mon Évidence","Ma Petite Maman","Tous à la fois 😄"],ok:[0,1,2,3],bravo:"Tous ces noms sont pour toi. ❤️"}
+];
+
+/* Un petit mot par jour : 21 cartes, du 29 novembre au 19 décembre */
+const MOTS=[
+ "Joyeux anniversaire ! Aujourd’hui, c’est toi la reine de la journée. 👑",
+ "Merci d’être celle que tu es, tout simplement.",
+ "Ton sourire a le pouvoir de changer toute une journée.",
+ "Prends un moment pour toi aujourd’hui. Tu le mérites.",
+ "Une pensée pour ton rire, mon préféré.",
+ "Rappelle-toi : tu es plus forte que tu ne le crois.",
+ "Si tu lis ceci, souris. C’est tout ce que je demande. 🙂",
+ "Je pense à toi, juste comme ça.",
+ "Ta douceur est une vraie force. N’en doute jamais.",
+ "Raconte-moi ce qui t’a fait rire aujourd’hui.",
+ "Il y a des personnes qui rendent les jours plus légers. Toi, par exemple.",
+ "Petit rappel : tu fais de ton mieux, et c’est déjà beaucoup.",
+ "Plus que quelques jours avant notre journée. J’y pense déjà. ✨",
+ "Respire un bon coup. Tiens, un câlin virtuel ! 🤗",
+ "Quel est le meilleur moment de ta semaine ? Je suis curieux.",
+ "Tu mérites des surprises, de celles qui font sourire.",
+ "Plus que quelques jours. Prépare tes envies pour le 19 ! 🎬🍦",
+ "Merci pour ta patience. Elle compte plus que tu ne l’imagines.",
+ "Plus que deux jours. J’ai hâte de te voir sourire en vrai.",
+ "Dernière nuit avant notre journée. Repose-toi bien. 🌙",
+ "C’est aujourd’hui ! Notre journée commence. ❤️"
+];
+
+/* Coupons : [emoji, titre, détail] */
+const COUPONS=[
+ ["🍨","Une glace de ton choix","Je t’emmène chez le glacier que tu veux."],
+ ["🎬","Une soirée film, tu décides de tout","Film, plaid et grignotages : c’est toi qui choisis."],
+ ["🤗","Un câlin de 5 minutes","Sans téléphone et sans interruption."],
+ ["🍽️","Un repas préparé pour toi","Ton plat préféré, fait avec soin."],
+ ["🌹","Un moment rien que pour toi","Tu demandes, je m’occupe de tout."]
+];
+/* ===== FIN ===== */
+
+const $=id=>document.getElementById(id);
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const apercu=()=>location.hash==="#apercu";
+const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const dateFr=t=>new Date(t).toLocaleDateString("fr-FR",{day:"numeric",month:"long",timeZone:"Africa/Porto-Novo"});
+function pop(h){$("ov").innerHTML=`<div class="msg">${h}</div>`;$("ov").hidden=false}
+
+/* --- Rappels d'agenda : événement quotidien, 09 h au Bénin --- */
+function ajouterAgenda(){
+ const ics=[
+  "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Astride et Narcisse//Rappels quotidiens//FR",
+  "CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT",
+  "UID:astride-petit-mot-2026@narcissesemenou",
+  "DTSTAMP:20261129T094000Z","DTSTART:20261130T080000Z","DTEND:20261130T081000Z",
+  "RRULE:FREQ=DAILY;COUNT=20",
+  "SUMMARY:Ton petit mot du jour ❤️",
+  "DESCRIPTION:Coucou Ma Petite Maman ❤️ Ton petit univers t'attend. Va découvrir ton mot du jour ici : https://narcissesemenou5-crypto.github.io/astride-7k2m/",
+  "BEGIN:VALARM","TRIGGER:PT0M","ACTION:DISPLAY","DESCRIPTION:Ton petit mot du jour t'attend ❤️","END:VALARM",
+  "END:VEVENT","END:VCALENDAR"
+ ].join("\r\n");
+ const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"});
+ const url=URL.createObjectURL(blob);const a=document.createElement("a");
+ a.href=url;a.download="Rappels_Astride_09h.ics";document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),1500);
+}
+$("agendaBtn").addEventListener("click",ajouterAgenda);
+$("ov").onclick=()=>$("ov").hidden=true;
+
+/* --- Quiz --- */
+let qi=0,essais=0;
+function showQ(){
+ const q=QUIZ[qi];essais=0;
+ $("qn").textContent="Question "+(qi+1)+" sur "+QUIZ.length;
+ $("qq").textContent=q.q;$("qm").textContent="";$("qo").innerHTML="";
+ q.o.forEach((t,i)=>{
+  const b=document.createElement("button");
+  b.type="button";b.className="qo";b.textContent=t;
+  b.onclick=()=>repondre(i,b);
+  $("qo").appendChild(b);
+ });
+}
+function fige(){$("qo").querySelectorAll("button").forEach(b=>b.disabled=true)}
+function repondre(i,b){
+ const q=QUIZ[qi];
+ if(q.ok.includes(i)){fige();$("qm").textContent=q.bravo;setTimeout(suite,1400);return}
+ essais++;b.disabled=true;
+ if(essais>=2){fige();$("qm").textContent="C’était : "+q.o[q.ok[0]]+". "+q.bravo;setTimeout(suite,2000)}
+ else $("qm").textContent="Pas tout à fait 😉 Essaie encore.";
+}
+function suite(){qi++;qi<QUIZ.length?showQ():ouvrir()}
+
+/* --- Page principale --- */
+function ouvrir(){
+ put("astride19_ok","1");
+ $("quiz").hidden=true;$("main").hidden=false;scrollTo(0,0);
+ compte();cartes();coupons();
+}
+function compte(){
+ const d=Math.ceil((JOUR_J-Date.now())/864e5);
+ $("cdn").textContent=d>1?"Plus que "+d+" jours avant notre journée":d===1?"C’est demain !":Date.now()<JOUR_J+864e5?"Notre journée, c’est aujourd’hui ❤️":"Notre journée du 19 décembre 💛";
+}
+function cartes(){
+ const g=$("jours");g.innerHTML="";
+ MOTS.forEach((m,i)=>{
+  const t=DEBUT+i*864e5,ouvert=apercu()||Date.now()>=t;
+  const b=document.createElement("button");
+  b.type="button";b.className="jr"+(ouvert?" open":"");
+  b.textContent=ouvert?(i+1):"🔒";
+  b.setAttribute("aria-label",ouvert?"Carte du "+dateFr(t):"Carte verrouillée, ouverture le "+dateFr(t));
+  b.onclick=()=>pop(ouvert?`<small>${dateFr(t)}</small>${m}`:`<small>🔒 ${dateFr(t)}</small>Cette carte s’ouvrira le ${dateFr(t)}. Un peu de patience… 😉`);
+  g.appendChild(b);
+ });
+}
+function coupons(){
+ let used=[];try{used=JSON.parse(get("astride19_cp")||"[]")}catch(e){}
+ const box=$("coupons");box.innerHTML="";
+ COUPONS.forEach((c,i)=>{
+  const d=document.createElement("div");d.className="cp";
+  d.innerHTML=`<span class="em">${c[0]}</span><div><b>${c[1]}</b><small>${c[2]}</small></div>`;
+  const b=document.createElement("button");b.type="button";
+  const marque=()=>{b.textContent="✓ Utilisé";b.disabled=true};
+  if(used.includes(i))marque();else b.textContent="Utiliser";
+  b.onclick=()=>{
+   window.open(wa("🎁 *Astride utilise son coupon :* "+c[1]+" ❤️"),"_blank");
+   used.push(i);put("astride19_cp",JSON.stringify(used));marque();
+  };
+  d.appendChild(b);box.appendChild(d);
+ });
+}
+
+/* --- Choix + billet --- */
+const form=$("choix");
+form.querySelectorAll('input[name="glacier"]').forEach(r=>r.addEventListener("change",()=>{
+ const v=form.querySelector('input[name="glacier"]:checked');
+ $("glacierPrecise").hidden=!(v&&v.dataset.precise);
+}));
+const many=n=>[...form.querySelectorAll(`input[name="${n}"]:checked`)].map(e=>e.value).join(", ");
+const one=n=>{const e=form.querySelector(`input[name="${n}"]:checked`);return e?e.value:""};
+const txt=n=>form.elements[n].value.trim();
+let message="";
+form.addEventListener("submit",e=>{
+ e.preventDefault();
+ const L=[
+  ["🎬","Film",many("film")],["🎞️","Film précis",txt("filmPrecise")],
+  ["🍦","Glacier",one("glacier")],["📍","Précision",(form.querySelector('input[name="glacier"]:checked')||{dataset:{}}).dataset.precise?txt("glacierPrecise"):""],
+  ["🍽️","Repas",many("repas")],["🍫","Gourmandises",many("douceurs")],
+  ["🎂","Gâteau",one("gateau")],["🥤","Boissons",many("boisson")],
+  ["🌹","Fleurs",one("fleurs")],["✨","Ambiance",many("ambiance")],
+  ["💗","Autres envies",txt("autres")]
+ ].filter(l=>l[2]);
+ if(!L.length){$("err").textContent="Coche au moins une envie, ou écris-moi un petit mot.";return}
+ $("err").textContent="";
+
+ /* billet (construit sans HTML libre : pas de risque avec ce qu’elle écrit) */
+ const t=$("ticket");t.innerHTML="";
+ const add=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;x.textContent=text;t.appendChild(x);return x};
+ add("p","eyebrow","Billet d’invitation");
+ add("h3","","Notre journée");
+ add("p","when","Samedi 19 décembre 2026");
+ const ul=document.createElement("ul");
+ L.forEach(l=>{const li=document.createElement("li");const b=document.createElement("b");b.textContent=l[0]+" "+l[1]+" : ";li.appendChild(b);li.appendChild(document.createTextNode(l[2]));ul.appendChild(li)});
+ t.appendChild(ul);
+ const p=document.createElement("div");p.className="perf";t.appendChild(p);
+ add("p","stub sc","Pour deux · Astride & Narcisse");
+
+ message="💌 *MES CHOIX POUR NOTRE JOURNÉE DU 19 DÉCEMBRE* ❤️\n\n"+
+  L.map(l=>l[0]+" *"+l[1]+" :* "+l[2]).join("\n\n")+
+  "\n\nVoilà mes petites envies pour notre journée à deux. J’ai hâte ! 🥰";
+ const url=wa(message);
+ $("again").href=url;$("ok").hidden=false;
+ window.open(url,"_blank");
+ $("ok").scrollIntoView({behavior:"smooth"});
+});
+$("copy").onclick=async()=>{
+ try{await navigator.clipboard.writeText(message);$("copied").textContent="Message copié. Colle-le dans WhatsApp."}
+ catch(e){$("copied").textContent="Copie impossible ici : utilise le lien ci-dessus."}
+};
+
+/* --- Questions qui se déplient une à une --- */
+const steps=[...form.querySelectorAll("fieldset")],passe=new Set();
+let cour=0,vu=0,fini=false;
+const vals=fs=>[...fs.querySelectorAll("input:checked")].map(e=>e.value)
+ .concat([...fs.querySelectorAll("input.in,textarea.in")].filter(e=>!e.hidden&&e.value.trim()).map(e=>e.value.trim()));
+function rendre(){
+ steps.forEach((fs,i)=>{
+  const v=vals(fs),ouvert=i===cour;
+  fs.hidden=i>vu;
+  fs._b.hidden=!ouvert;
+  fs._h.setAttribute("aria-expanded",ouvert);
+  fs.classList.toggle("fait",v.length>0);
+  let sm=v.length?v.join(", "):passe.has(i)?"Passée":ouvert?"":"À répondre";
+  if(sm.length>70)sm=sm.slice(0,67)+"…";
+  fs._sm.textContent=sm;fs._sm.hidden=!sm;
+  fs._tg.textContent=ouvert?"":(v.length?"✓ Modifier":"Répondre");
+  fs._nx.disabled=!v.length;
+  fs._sk.hidden=v.length>0;
+ });
+ $("prog").textContent=(fini&&cour<0)?"Tout est prêt ✓":"Question "+((cour<0?vu:cour)+1)+" sur "+steps.length;
+ $("sendWrap").hidden=!fini;
+}
+function va(i){
+ const n=steps.findIndex((fs,j)=>j>i&&!vals(fs).length&&!passe.has(j));
+ if(n<0){fini=true;cour=-1;rendre();setTimeout(()=>$("sendWrap").scrollIntoView({behavior:"smooth",block:"center"}),150)}
+ else{vu=Math.max(vu,n);cour=n;rendre();setTimeout(()=>steps[n].scrollIntoView({behavior:"smooth",block:"start"}),150)}
+}
+steps.forEach((fs,i)=>{
+ const leg=fs.querySelector("legend");
+ const titre=leg.textContent.replace(/(\S+)\s+\d+\.\s*/,"$1 ");
+ leg.classList.add("vh");fs.classList.add("stp");
+ const b=document.createElement("div");b.className="sb";
+ [...fs.children].forEach(c=>{if(c!==leg)b.appendChild(c)});
+ const h=document.createElement("button");h.type="button";h.className="sh";
+ h.innerHTML='<span><b></b><span class="sm"></span></span><span class="tg"></span>';
+ h.querySelector("b").textContent=titre;
+ const a=document.createElement("div");a.className="sa";
+ const sk=document.createElement("button");sk.type="button";sk.textContent="Passer";
+ const nx=document.createElement("button");nx.type="button";nx.className="nx";
+ nx.textContent=i===steps.length-1?"Terminer ✓":"Suivant ›";
+ a.append(sk,nx);b.appendChild(a);fs.append(h,b);
+ fs._h=h;fs._b=b;fs._sm=h.querySelector(".sm");fs._tg=h.querySelector(".tg");fs._sk=sk;fs._nx=nx;
+ h.onclick=()=>{if(cour!==i){cour=i;rendre();setTimeout(()=>fs.scrollIntoView({behavior:"smooth",block:"start"}),100)}};
+ sk.onclick=()=>{passe.add(i);va(i)};
+ nx.onclick=()=>va(i);
+ /* choix unique : la suite se déplie toute seule (sauf « glacier en tête », où elle doit écrire le nom) */
+ fs.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.type==="radio"&&!t.dataset.precise){passe.delete(i);rendre();setTimeout(()=>va(i),450)}
+  else rendre();
+ });
+ fs.addEventListener("input",rendre);
+});
+rendre();
+
+/* --- Démarrage : le quiz n’est demandé qu’une fois --- */
+addEventListener("hashchange",()=>{if(!$("main").hidden)cartes()});
+if(location.hash==="#quiz"){try{localStorage.removeItem("astride19_ok");localStorage.removeItem("astride19_cp")}catch(e){}}
+if(get("astride19_ok")==="1"||apercu())ouvrir();else showQ();
+</script></body></html>
